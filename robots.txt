@@ -1,4 +1,4 @@
-# robots.txt — ncc-prices
+# robots.txt — cs-prices
 User-agent: *
 Allow: /
 
