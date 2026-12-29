@@ -107,7 +107,7 @@ async function main() {
     list.forEach((e, i) => { e.position = i + 1; });
     obj.itemListElement = list;
     obj.numberOfItems = list.length;
-    obj.description = 'قائمة أسعار Cairo Scape: ' + fmt(ITEMS) + ' صنف و' + fmt(PRICES) + ' سعر في ' + SECS + ' قسمًا — نفس أرقام قائمة NCC (/api/v1/index.json)';
+    obj.description = 'قائمة أسعار Cairo Scape: ' + fmt(ITEMS) + ' صنف و' + fmt(PRICES) + ' سعر في ' + SECS + ' قسمًا — محدَّثة من واجهة الأسعار وقت البناء';
     hits++;
     return '<script type="application/ld+json">' + JSON.stringify(obj) + '</script>';
   });
