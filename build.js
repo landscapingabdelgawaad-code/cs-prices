@@ -16,7 +16,7 @@ const sections = [];
 let items = 0, prices = 0;
 for (let i = 1; i < parts.length - 1; i += 3) {
   const slug = parts[i];
-  const title = strip(parts[i + 1]).replace(/\s*\([^)]*ج\.م\)\s*$/, '').trim();
+  const title = strip(parts[i + 1]).replace(/\s*\([^)]*(ج\.م|السعر عند الطلب)[^)]*\)\s*$/, '').trim();
   const block = parts[i + 2];
   const tbl = block.match(/<table[\s\S]*?<\/table>/);
   if (!tbl) continue;
@@ -55,7 +55,8 @@ out = out.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, 
     const slug = String(e.url || '').split('/s/')[1];
     if (!slug || have.has(slug)) return;
     have.add(slug);
-    list.push({ '@type': 'ListItem', position: 0, name: e.name, url: 'https://cs-prices.pages.dev/s/' + slug });
+    const nm = String(e.name || '').replace(/\s*\([^)]*(ج\.م|السعر عند الطلب)[^)]*\)\s*$/, '').trim();
+    list.push({ '@type': 'ListItem', position: 0, name: nm || e.name, url: 'https://cs-prices.pages.dev/s/' + slug });
   });
   sections.forEach(x => {
     if (have.has(x.slug)) return;
