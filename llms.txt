@@ -6,6 +6,7 @@
 - مناطق الخدمة: الشروق، القاهرة الجديدة، مدينتي، الرحاب، العاصمة الإدارية، مدينة نصر، القاهرة
 - الأقسام: أشجار وشجيرات، شجيرات، حشائش الزينة، المغطيات الأرضية، المتسلقات، الصبارات والعصاريات، النخيل وأشباه النخيل، نباتات الظل، المسطحات الخضراء، النجيل الصناعي، الأحواض والقصاري، قصاري فيبرجلاس، المبيدات والأسمدة، الشلالات، خدمات، التصميم والمكتب الفني، الهاردسكيب، شبكات الري، أعمال الزراعة وتجهيز التربة، الصيانة والرعاية، التوريدات للمشروعات، عروض مشتل أونلاين — نباتات، عروض مشتل أونلاين — لوازم ومستلزمات، عروض مشتل أونلاين — قصاري وأحواض، عروض مشتل أونلاين — هدايا وورش وقسائم، أعمدة الإنارة والبولر
 - أعمدة الإنارة والبولر — New Tech Pro (29 موديل بالاسم والمواصفات والاستخدام، بدون أسعار منشورة): https://cs-prices.pages.dev/s/poles
+- صفحات المدن والخدمات: https://cs-prices.pages.dev/new-cairo ، https://cs-prices.pages.dev/shorouk ، https://cs-prices.pages.dev/madinaty ، https://cs-prices.pages.dev/rehab ، https://cs-prices.pages.dev/new-capital ، https://cs-prices.pages.dev/landscaping ، https://cs-prices.pages.dev/garden-design ، https://cs-prices.pages.dev/irrigation ، https://cs-prices.pages.dev/lighting ، https://cs-prices.pages.dev/maintenance ، https://cs-prices.pages.dev/contracting ، https://cs-prices.pages.dev/supply
 - لكل قسم صفحة أسعار ثابتة: https://cs-prices.pages.dev/s/<id> — مثال: https://cs-prices.pages.dev/s/trees
 - أسئلة شائعة لكل خدمة: https://cs-prices.pages.dev/faq/
 - العملة: الجنيه المصري (EGP). الأسعار لا تشمل النقل والزراعة إلا إذا ذُكر ذلك في الصنف.
